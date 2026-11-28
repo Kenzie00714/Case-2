@@ -40,3 +40,6 @@ In the Dev demo run, we sould have a drop down menu where we can choose the scre
 - Make sure the story outcomes stay consistent with the player’s decisions. For example, in the NYC route, I chose to walk across the George Washington Bridge, but the following updates mentioned driving and using fuel. The transition wasn’t entirely clear.
 - During playthroughs, double-check that resource changes (fuel, food, water, health) accurately reflect the player’s actions and that the underlying calculations are working as intended.
 - Continue testing different routes and difficulty settings to make sure the gameplay feels balanced and consistent across scenarios.
+
+For the minigame tooltip, it should say "You get two chances to win for every minigame."
+
