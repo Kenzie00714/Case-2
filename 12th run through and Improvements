@@ -47,9 +47,22 @@ The player demo and the dev demo should have different funtions. where the playe
 There should be an option for the player to select either a Demo, 5-days, or 7-day run of the game
 The players demo version will only be 4 scenarios and 1 mini game at the maximum. They will have the normal game rules applied so they will get to choose which route, difficulty level, tutorial, and backstory so it replicates their experience as a normal run. BUT we want to leave them on a cliffhanger, regardless of the run the player is doing we want the final scenario to end in an infection scratch so the scratch visual should show across the screen like normal but then the screen fades to black
 after the demo screen fades to black we use the following cliffhanger.
-• Beat 1: Fade in smoothly, hold for 2 seconds, then fade out completely so the screen is pitch black again.
-• The Pause: Leave the screen completely black for 1.5 seconds (simulating the character frantically patting their bag in the dark).
-• Beat 2: Pop the final lines in sharply (maybe in red or slightly shaking text), hold for 2.5 seconds, and slam straight into your Title / "To Be Continued" screen.
-• Beat 1: "You reach for your medkit to inject the suppressant." (Fades out)
-• Beat 2: "Your bag is empty."
-"You left the kit behind."
+Beat 1: The Action (3.5 seconds total)
+"You reach into your medkit for the serum to stop the infection."
+• Fade in: 0.5s
+• Hold (Reading time): 2.5s (Needs an extra half-second since it's a 13-word sentence)
+• Fade out: 0.5s
+Black Screen Pause (1.0 second)
+• Leave the screen completely black for 1.0s to simulate the player frantically feeling around inside the empty medkit.
+Beat 2: The Realization (2.8 seconds total)
+"Nothing. You left it behind."
+• Pop in (No fade): 0.0s (Instant appearance creates a sudden gut-punch)
+• Hold (Reading time): 2.3s
+• Fade out: 0.5s
+Black Screen Pause (0.8 seconds)
+• A brief, breathless silence (0.8s) before the final thought hits.
+Beat 3: The Hook (1.5 seconds total)
+"What now?"
+• Pop in (No fade): 0.0s (Slightly larger font or bold white/red)
+• Hold: 1.5s
+• Cut to Title Screen: 0.0s (Hard cut straight to your Title / "To Be Continued" screen—do not fade out Beat 3, let the title slam right over it)
