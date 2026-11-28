@@ -43,6 +43,7 @@ In the Dev demo run, we sould have a drop down menu where we can choose the scre
 
 For the minigame tooltip, it should say "You get two chances to win for every minigame."
 
+The player demo and the dev demo should have different funtions. where the player demo is preset with the below and the dev demo should allow the dev to select a screen from a drop down so we can see specific graphics and endings
 There should be an option for the player to select either a Demo, 5-days, or 7-day run of the game
 The players demo version will only be 4 scenarios and 1 mini game at the maximum. They will have the normal game rules applied so they will get to choose which route, difficulty level, tutorial, and backstory so it replicates their experience as a normal run. BUT we want to leave them on a cliffhanger, regardless of the run the player is doing we want the final scenario to end in an infection scratch so the scratch visual should show across the screen like normal but then the screen fades to black
 after the demo screen fades to black we use the following cliffhanger.
