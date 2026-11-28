@@ -66,3 +66,10 @@ Beat 3: The Hook (1.5 seconds total)
 • Pop in (No fade): 0.0s (Slightly larger font or bold white/red)
 • Hold: 1.5s
 • Cut to Title Screen: 0.0s (Hard cut straight to your Title / "To Be Continued" screen—do not fade out Beat 3, let the title slam right over it)
+
+
+For the minigame tooltip, it should say "You get two chances to win for every minigame."
+Too many stitches for stitches minigame. Have 6 be the maximum. Player should get 1 for stitching in the darker green circle and 2 for stitching when the white circle is in-line with the light green circle.
+I have a coat/"winter gear" in some situations but I still lose 1 HP for being outside. I should not lose health if I am properly equipped.
+When new info/hints are being displayed, the timer for decisions should stop and the background should be faded/grayed out until the player chooses to dismiss the hint. That way players are not punished for reading the hints and are able to digest information properly.
+Days should have up to 2 scenarios, not mandatory 2 scenarios. This is primarily for the last day where the player may make it to the safe zone before they've done their additional scenarios. The game should end once the player gets to the gate and is admitted, not after the scenarios have all run their course.
