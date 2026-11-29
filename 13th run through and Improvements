@@ -32,3 +32,5 @@ the side mission bubble, move the point to the top right eliminate the "pick up 
 The "You left it behind" text in the demo doesn't stay on the screen for as long as the one before it. It also doesn't fade in. It just appears.
 
 The amount of food and water should be converted into the approx number of days on hand the player has. This might help with their selections as seeing "40" is very unclear of how much they actually have until they run out. Fuel can keep the gallons
+
+Instead of giving the scenario a title name like Capitol run or ice storm, just say the county and state
