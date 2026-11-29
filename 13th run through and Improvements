@@ -18,3 +18,7 @@ On the demo, once the player has been scratched lets lessen the transition time 
 In the main menu, when switching between Demo, 5 days, and 7 days, sometimes it would show as starting in New York, other times starting in New York City. It should be consistent. Also New York as a destination from Utah would sometimes say "New York", other times "Governors Island (New York)". It should be consistent across all modes and across all naming conventions.
 
 The "Pick your route" text bar cuts off the top of the route options below. There needs to be more space between them to avoid visual overlap.
+
+Remove the "Details" button in the bottom left corner during gameplay. It is an unnecessary feature now.
+
+The news doesn't always fit in the entire text bubble. My route had me going through texas then into new mexico, but the news was talking about the condition in counties in both states. I should only be seeing the condition of the next county, not the very next one too, if space cannot allow it in the news bubble.
