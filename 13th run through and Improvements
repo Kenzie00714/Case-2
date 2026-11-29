@@ -30,3 +30,5 @@ On the average weather bubble: shift the temperature over to the left so the lin
 the side mission bubble, move the point to the top right eliminate the "pick up on the way" this should make the bubble smaller. When the side mission opporunity scenario comes up it should resemble the same colors as the side mission.
 
 The "You left it behind" text in the demo doesn't stay on the screen for as long as the one before it. It also doesn't fade in. It just appears.
+
+The amount of food and water should be converted into the approx number of days on hand the player has. This might help with their selections as seeing "40" is very unclear of how much they actually have until they run out. Fuel can keep the gallons
