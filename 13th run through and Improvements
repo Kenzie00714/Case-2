@@ -31,8 +31,8 @@ the side mission bubble, move the point to the top right eliminate the "pick up 
 
 The "You left it behind" text in the demo doesn't stay on the screen for as long as the one before it. It also doesn't fade in. It just appears.
 
-The amount of food and water should be converted into the approx number of days on hand the player has. This might help with their selections as seeing "40" is very unclear of how much they actually have until they run out. Fuel can keep the gallons
 
+The amount of food and water should be converted into the approx number of days on hand the player has. This might help with their selections as seeing "40" is very unclear of how much they actually have until they run out. Fuel can keep the gallons. If the player is in a scenario where they can trade food or water for something, it should say trade x number of days of food or water (depending on what it's offering to trade)
 Instead of giving the scenario a title name like Capitol run or ice storm, just say the county and state
 
 Encountering some lag/latency issues. Past screens are visible briefly after advancing to the next day. Past screens should be cleared from the active memory when the player advances forward.
