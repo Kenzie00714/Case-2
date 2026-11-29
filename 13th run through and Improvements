@@ -16,3 +16,5 @@ Fuel −9.1 gal driving · +9.1 gal fuel found in town
 On the demo, once the player has been scratched lets lessen the transition time by 1.5 seconds. it seems a little long right now but we still want the player to read how they were scratched.
 
 In the main menu, when switching between Demo, 5 days, and 7 days, sometimes it would show as starting in New York, other times starting in New York City. It should be consistent. Also New York as a destination from Utah would sometimes say "New York", other times "Governors Island (New York)". It should be consistent across all modes and across all naming conventions.
+
+The "Pick your route" text bar cuts off the top of the route options below. There needs to be more space between them to avoid visual overlap.
