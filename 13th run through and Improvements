@@ -12,3 +12,5 @@ If there are updates like the 3 lines below, lets combine them. It is too much t
 Food +15 the mini game · −7 eating and drinking · +3 food and water found in town
 Water +15 the mini game · −9 eating and drinking · +1 food and water found in town
 Fuel −9.1 gal driving · +9.1 gal fuel found in town
+
+On the demo, once the player has been scratched lets lessen the transition time by 1.5 seconds. it seems a little long right now but we still want the player to read how they were scratched.
