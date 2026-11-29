@@ -35,10 +35,12 @@ The "You left it behind" text in the demo doesn't stay on the screen for as long
 The amount of food and water should be converted into the approx number of days on hand the player has. This might help with their selections as seeing "40" is very unclear of how much they actually have until they run out. Fuel can keep the gallons. If the player is in a scenario where they can trade food or water for something, it should say trade x number of days of food or water (depending on what it's offering to trade)
 Instead of giving the scenario a title name like Capitol run or ice storm, just say the county and state
 
-Encountering some lag/latency issues. Past screens are visible briefly after advancing to the next day or when starting a new run. Past screens should be cleared from the active memory when the player advances forward.
+Encountering some lag/latency issues on my device. Past screens are visible briefly after advancing to the next day or when starting a new run. Past screens should be cleared from the active memory when the player advances forward.
 
 Legends of the road should have a second toggle for Hard mode as people who win in hardmode will likely have higher scores than those who play in normal.
 
 The crash sound effect should have more tire screeching and glass shattering sound.
 
 change the player death by dehydration effect to Cracking & Dusting: Make the character model or sprite look dry, wrinkled, or cracked like sun-baked mud, then crumble into fine dust or sand particles on the ground.
+
+I thought I got winter gear but I continued to take damage from the cold. It should be clear whether the player is equipped or not, and the player should not receive cold damage if they are properly equipped. Also increase cold damage to 2 from 1.
