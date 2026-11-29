@@ -34,3 +34,5 @@ The "You left it behind" text in the demo doesn't stay on the screen for as long
 The amount of food and water should be converted into the approx number of days on hand the player has. This might help with their selections as seeing "40" is very unclear of how much they actually have until they run out. Fuel can keep the gallons
 
 Instead of giving the scenario a title name like Capitol run or ice storm, just say the county and state
+
+Encountering some lag/latency issues. Past screens are visible briefly after advancing to the next day. Past screens should be cleared from the active memory when the player advances forward.
