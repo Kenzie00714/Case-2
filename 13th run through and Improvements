@@ -1,6 +1,7 @@
 https://claude.ai/artifact/HDuqzDCNdwopCwFkm7biXQ
 
 Improvements for next run
+all scernarios should have 45 seconds to make a decision. on the hard mode, they get 30 seconds (on demo, 5-day, and 7-day runs)
 I started out the demo in Austin, the average temp was 46 degrees and it says an ice storm just hit? that doesn't add up. The scenarios need to take the average temp into consideration to depict a more accurate experience (for all routes)
 also on the Austin route, my second stop was in "dalls" but the map route spotted me more east Texas. We need to ensure the scenario locations and the mapped routes match. We may need to update the scenario locations as opposed to the routes taken
 I like the static of the radio on the backstory, but when the signal breaks there is a sort of symbol sound, it may sound better if that "signal break" sound is extended it may sound more similar to a bad signal. For instance it currently has the signal brak when the word starts, lets hold that signal break sound until the word is decoded.
@@ -22,3 +23,8 @@ The "Pick your route" text bar cuts off the top of the route options below. Ther
 Remove the "Details" button in the bottom left corner during gameplay. It is an unnecessary feature now.
 
 The news doesn't always fit in the entire text bubble. My route had me going through texas then into new mexico, but the news was talking about the condition in counties in both states. I should only be seeing the condition of the next county, not the very next one too, if space cannot allow it in the news bubble.
+
+On the average weather bubble: shift the temperature over to the left so the line start above the weather icon and that should move "average" up to make it one line. That should allow the county information lines to align with the weather icon and make the cold weather tip a little smaller.
+
+the side mission bubble, move the point to the top right eliminate the "pick up on the way" this should make the bubble smaller. When the side mission opporunity scenario comes up it should resemble the same colors as the side mission.
+
