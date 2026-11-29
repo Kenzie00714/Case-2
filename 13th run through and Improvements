@@ -36,3 +36,5 @@ The amount of food and water should be converted into the approx number of days 
 Instead of giving the scenario a title name like Capitol run or ice storm, just say the county and state
 
 Encountering some lag/latency issues. Past screens are visible briefly after advancing to the next day. Past screens should be cleared from the active memory when the player advances forward.
+
+Legends of the road should have a second toggle for Hard mode as people who win in hardmode will likely have higher scores than those who play in normal.
